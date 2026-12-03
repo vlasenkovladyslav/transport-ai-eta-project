@@ -1,0 +1,13 @@
+{
+  "dataset_rows": 100,
+  "train_rows": 80,
+  "test_rows": 20,
+  "model": "RandomForestRegressor",
+  "n_estimators": 160,
+  "max_depth": 8,
+  "random_state": 7,
+  "mae_minutes": 4.544167100694446,
+  "rmse_minutes": 6.906801072240613,
+  "r2": 0.779348081706394,
+  "note": "Синтетические учебные данные; метрики не являются подтверждением качества на реальном городском маршруте."
+}
